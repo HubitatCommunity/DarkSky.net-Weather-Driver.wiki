@@ -5,7 +5,7 @@ Copyright 2020 @Matthew (Scottma61)
 
 [Hubitat Community Discussion](https://community.hubitat.com/t/release-darksky-net-weather-driver-no-pws-required/22699): 
 
-_DarkSky has been acquired by Apple_ ([Apple Acquires Weather App DarkSky - MacRumors](https://www.macrumors.com/2020/03/31/apple-acquires-weather-app-dark-sky/) _Before proceeding with this driver make sure you have your API Key as they have stopped issuing those. The API will continue to work through the end of 2021, then it will not be available and this driver will no longer function._
+_DarkSky has been acquired by Apple_ ([Apple Acquires Weather App DarkSky - MacRumors](https://www.macrumors.com/2020/03/31/apple-acquires-weather-app-dark-sky/)) _Before proceeding with this driver make sure you have your API Key as they have stopped issuing those. The API will continue to work through the end of 2021, then it will not be available and this driver will no longer function._
 
 **Some Notes:**
 Latitude and Longitude are pulled from the Hub by default. Make sure your Latitude and Longitude are set properly in your Hub settings. Optionally, you may override the hub's coordnates and input an alternative latitude and longitude.  The coordinates are used both for the Sunrise/Sunset times and the DarkSky forecast location.
