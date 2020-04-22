@@ -87,21 +87,21 @@ On the 'threedayfcstTile' there is a hyperlink on the 'Today' text that will tak
 On the 'alertTile' that will just list weather alerts (or 'No current weather alerts for this area.'). Hyperlinks will take you to the hub location's weather details page on Darksky.net for no alerts, or the weather.gov alert details page if there is an alert.
 
 Dashboard tiles are limited to a maximum of 1,024 characters.  If an attrbute's value ewxceeds that if will display 'Please select and attribute' instead of the attributes's value.  The driver does a lot of 'behind the scenes' adjustments to prevent ths message from occuring.  That means the tile's appearance may change based on the weather conditions.  For example, if the character limt is eceeds the driver will start to eliminate hyperlinks and/or icons to shorten the number of characters.  As a last resort, all formatting and icons are removed, and a the text is truncated to 1,024 characters.  That prcess is described here:
-'myTile' handling of greater than 1,024 characters:
--> Will show default 'with all icons' and 'with html formatting', if possible. If not:
---> Will show 'myTile' with as many icons as fill fit with html formatting, if possible. If not:
-----> Will show 'myTile' with all icons removed but with html formatting, if possible. If not:
-------> Will show 'myTile' with no icons and no html formatting, if possible. If not:
----------> Will show 'myTile' with no icons, no html formatting and text truncated to 1,024 characters.
+* 'myTile' handling of greater than 1,024 characters:
+* -> Will show default 'with all icons' and 'with html formatting', if possible. If not:
+* --> Will show 'myTile' with as many icons as fill fit with html formatting, if possible. If not:
+* ----> Will show 'myTile' with all icons removed but with html formatting, if possible. If not:
+* ------> Will show 'myTile' with no icons and no html formatting, if possible. If not:
+* ---------> Will show 'myTile' with no icons, no html formatting and text truncated to 1,024 characters.
 
 All required icons are contained in (https://raw.githubusercontent.com/HubitatCommunity/WeatherIcons/master/), I have created a TinyURL that reduces the number characters in the path to about 40% of the direct path. This is important as the 'myTile' has seven icons and the full path to those adds to the character limit of a dashboard tile. The TinyURL is: https://tinyurl.com/y6xrbhpf/ 
 
 ## **Lux**
 An estimated Lux is calculated by the driver using sunrise/sunset/twilight begins/twilight ends/cloud cover/ and/or current conditions.  The calculation assumes a maximum Lux of 10,000 for a clear sky at noon.  It adjusts proportionally for time time from twilight ends to Nonn in the montning, and Noon to twilight begins in the afternoon (the closer to noon, the higher the number).  It also factors in cloud cover.  If cloud cover is not available, it will estimate from the weather condition test.  The update lux routine checks at least every five minutes to see if a daytime/nighttime schedule change was needed (without polling) even if long polling intervals were selected.  It also provides an updated Lux calculation (again, without Polling) due to the time change.  The maximum lux is set by time of day as listed below:
-from Twilight begins until Sunrise: 50
-from Sunrise until Sunset 10,000
-from Sunset to Twilight ends: 50
-between Twilight ends and Twilight begins: 5
+* from Twilight begins until Sunrise: 50
+* from Sunrise until Sunset 10,000
+* from Sunset to Twilight ends: 50
+* between Twilight ends and Twilight begins: 5
 There is an option for 'lux smoothing/jitter control.' This basically rounds the lux calculation to reduce the variability (code/recommendation from @nh.schottfam) . This is optional and must be selected to enable it.  The lux smoothing/jitter control works as follows:
 If lux estimation is greater than 1,100 --> round to the nearest '800'
 else If lux estimation is greater than 400 --> round to the nearest '400'
