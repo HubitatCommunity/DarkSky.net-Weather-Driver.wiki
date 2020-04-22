@@ -109,18 +109,18 @@ else set lux = 5
 
 **## Attributions:**
 	Many people contributed to the creation of this driver.  Significant contributors include:
-	- @Cobra who adapted it from @mattw01's work and I thank them for that!
-	- @bangali for his original APIXU.COM base code that much of the early versions of this driver was
-	adapted from.
-	- @bangali for his the Sunrise-Sunset.org code used to calculate illuminance/lux and the more
-	recent adaptations of that code from @csteele in his continuation driver 'wx-ApiXU'.
-	- @csteele (and prior versions from @bangali) for the attribute selection code.
-	- @csteele for his examples on how to convert to asyncHttp calls to reduce Hub resource utilization.
-	- @bangali also contributed the icon work from
-	https://github.com/jebbett for new cooler 'Alternative' weather icons with icons courtesy
-	of https://www.deviantart.com/vclouds/art/VClouds-Weather-Icons-179152045.
-	- @storageanarchy for his Dark Sky Icon mapping and some new icons to compliment the Vclouds set.
-	- @nh.schottfam for lots of code clean up and optimizations.
+* 	- @Cobra who adapted it from @mattw01's work and I thank them for that!
+* 	- @bangali for his original APIXU.COM base code that much of the early versions of this driver was
+* 	adapted from.
+* 	- @bangali for his the Sunrise-Sunset.org code used to calculate illuminance/lux and the more
+* 	recent adaptations of that code from @csteele in his continuation driver 'wx-ApiXU'.
+* 	- @csteele (and prior versions from @bangali) for the attribute selection code.
+* 	- @csteele for his examples on how to convert to asyncHttp calls to reduce Hub resource utilization.
+* 	- @bangali also contributed the icon work from
+* 	https://github.com/jebbett for new cooler 'Alternative' weather icons with icons courtesy
+* 	of https://www.deviantart.com/vclouds/art/VClouds-Weather-Icons-179152045.
+* 	- @storageanarchy for his Dark Sky Icon mapping and some new icons to compliment the Vclouds set.
+* 	- @nh.schottfam for lots of code clean up and optimizations.
 
 	In addition to all the cloned code from the Hubitat community, I have heavily modified/created new
 	code myself @Matthew (Scottma61) with lots of help from the Hubitat community.  If you believe you
