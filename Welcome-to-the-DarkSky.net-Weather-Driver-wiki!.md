@@ -1,9 +1,10 @@
-Welcome to the DarkSky.net-Weather-Driver wiki!
 **# DarkSky.net Weather Driver**
-	Import URL: https://raw.githubusercontent.com/HubitatCommunity/DarkSky.net-Weather-Driver/master/DarkSky.net%20Weather%20Driver.groovy
-	Copyright 2020 @Matthew (Scottma61)
+Import URL: https://raw.githubusercontent.com/HubitatCommunity/DarkSky.net-Weather-Driver/master/DarkSky.net%20Weather%20Driver.groovy
+Copyright 2020 @Matthew (Scottma61)
 
 	Please see extensive attributions and contribution at the end of this page.
+
+Hubitat Community Discussion: https://community.hubitat.com/t/release-darksky-net-weather-driver-no-pws-required/22699
 
 **Some Notes:**
 Latitude and Longitude are pulled from the Hub by default. Make sure your Latitude and Longitude are set properly in your Hub settings. Optionally, you may override the hub's coordnates and input an alternative latitude and longitude.  The coordinates are used both for the Sunrise/Sunset times and the DarkSky forecast location.
