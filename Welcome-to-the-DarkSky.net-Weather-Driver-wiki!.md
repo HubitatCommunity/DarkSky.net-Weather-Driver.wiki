@@ -85,7 +85,7 @@ There are four 'Tile' attributes, built to be shown on dashboards.  They are 'my
 ![myTile](https://github.com/HubitatCommunity/DarkSky.net-Weather-Driver/blob/master/Resources/myTile.png)![myTile]
 ![3dayTile](https://github.com/HubitatCommunity/DarkSky.net-Weather-Driver/blob/master/Resources/myTile.png)![3dayTile]
 ![WSTile](https://github.com/HubitatCommunity/DarkSky.net-Weather-Driver/blob/master/Resources/weatherSummary.png)![WSTile]
-![AlertTile](https://github.com/HubitatCommunity/DarkSky.net-Weather-Driver/blob/master/Resources/alertTile.png)![AlertTile]
+![AlertTile](https://github.com/HubitatCommunity/DarkSky.net-Weather-Driver/blob/master/Resources/AlertTile.png)![AlertTile]
 
 On 'myTile', if there is a weather alert, it will show in red italics. That weather alert will also be a hyperlink to the weather.gov 1 alert details page. Those weather.gov 1 links can be quite long, but the reduced formatting mentioned above should prevent exceeding the 1,024 character limit in most cases. If it does exceed the limit, the hyperlink will first revert to the Hub location's weather details page on Darsky.net where you can get details on the alert, and if it still exceeds the character limit, the hyperlink will be omitted.
 On the 'threedayfcstTile' there is a hyperlink on the 'Today' text that will take you to the hub location's weather details page on Darksky.net
