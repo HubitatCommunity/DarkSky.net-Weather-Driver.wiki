@@ -78,7 +78,7 @@ There are many other 'optional' attributes that can be selected if you need thos
 You may select the number of decimals shown. There are two groups i) Temperature, Wind Speed & Distance, ii) Pressure. Each can be set indepently of the other. You may choose to display from none (0) to four (4) decimal places, although I am not certain any data sources provide that level of detail.
 
 There are three 'Dash' groups for attributes that are required by some dashboard weather tiles (see details below). If your dashboards are not showing/updating information from this driver you think it should be, check these and turn on for the dashboard in question. You should only turn on what you need to minimize database utilization.
-
+![Dashboard Tiles](https://github.com/HubitatCommunity/DarkSky.net-Weather-Driver/blob/master/Resources/DashTiles.png)
 There are two independent 'polling' intervals. One will run the poll interval selected during 'Daytime' hours and the second will run the interval selected during 'Nighttime'. They can be set the same or differently. I did this because I use the illuminance calculation so I wanted the 'Daytime' calculation to run frequently. However, at night I do not need it to run frequently so I reduce the frequency. 'Nighttime' is defined as between Twilight end and Twlight begin.
 
 There are four 'Tile' attributes, built to be shown on dashboards.  They are 'myTile', 'threedayfcstTile', 'alertTile', and 'weatherSummary'.  In a dashboard select the driver, then select a template of 'attribute', then those will be listed with the other indiviaual attributes the driver provides.  Remember to turn 'on' any optional attributesif you want them to be available in dashbaord or in Rule Machine.
