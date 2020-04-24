@@ -1,7 +1,7 @@
 **#[DarkSky.net Weather Driver](https://raw.githubusercontent.com/HubitatCommunity/DarkSky.net-Weather-Driver/master/DarkSky.net%20Weather%20Driver.groovy)**
 Copyright 2020 @Matthew (Scottma61)
 
-	Please see extensive attributions and contribution at the end of this page.
+	Please see extensive attributions and contributions at the end of this page.
 
 [Hubitat Community Discussion](https://community.hubitat.com/t/release-darksky-net-weather-driver-no-pws-required/22699): 
 
